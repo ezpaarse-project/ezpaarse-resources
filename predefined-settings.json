@@ -99,6 +99,22 @@
             "Output-Fields": "+sid,-print_identifier,-online_identifier,-publication_title,-unitid,-domain,-on_campus"
         }
     },
+    "00-fr-openalex-basic": {
+        "fullName": "openalex-basic", 
+        "country": "FR",
+        "Crypted-Fields": "none",
+        "Accept": "text/csv",
+        "Force-Parser": "oag",
+        "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{creditUsed}i<.*?>\""
+    },
+    "00-fr-openalex-clickandread": {
+        "fullName": "openalex-clickandread", 
+        "country": "FR",
+        "Crypted-Fields": "none",
+        "Accept": "text/csv",
+        "Force-Parser": "oag",
+        "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{ndIdRequested}i<.*?>\" \"%{nbIdReturn}i<.*?>\" \"%{nbIdReturnFromOpenalex}i<.*?>\" \"%{nbIdReturnFromCache}i<.*?>\" \"%{nbCreditUsed}i<.*?>\""
+    },
     "00-fr-inist-irevues-lodel-old": {
         "fullName": "INIST-CNRS - Irevues - Lodel (jusqu'au 13/11/2018)",
         "country": "FR",
