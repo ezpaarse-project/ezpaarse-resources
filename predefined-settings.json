@@ -106,7 +106,7 @@
             "Crypted-Fields": "none",
             "Accept": "text/csv",
             "Force-Parser": "oag",
-            "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{creditUsed}i<.*?>\""
+            "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{nbCreditUsed}i<.*?>\""
         }
     },
     "00-fr-openalex-clickandread": {
