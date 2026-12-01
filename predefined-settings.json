@@ -106,7 +106,7 @@
             "Crypted-Fields": "none",
             "Accept": "text/csv",
             "Force-Parser": "oag",
-            "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{nbCreditUsed}i<.*?>\""
+            "Log-Format-apache": "%h \"%{apikeyName}\" %t \"%r\" %>s %b \"%{referer}<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}<.*?>\" \"%{apikeyType}<.*?>\" \"%{ndIdRequested}<.*?>\" \"%{nbCreditUsed}<.*?>\" \"%{globalCreditLimit}<.*?>\" \"%{userCreditLimit}<.*?>\" \"%{remainingCredit}<.*?>\""
         }
     },
     "00-fr-openalex-clickandread": {
@@ -117,7 +117,7 @@
             "Accept": "text/csv",
             "Force-Parser": "oag",
             "ezPAARSE-Middlewares": "(only) user-agent-parser",
-            "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" [%{datetime}i<.*?>] \"%r\" %>s %b \"%{referer}i<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}i<.*?>\" \"%{apikeyType}i<.*?>\" \"%{ndIdRequested}i<.*?>\" \"%{nbIdReturn}i<.*?>\" \"%{nbIdReturnFromOpenalex}i<.*?>\" \"%{nbIdReturnFromCache}i<.*?>\" \"%{nbCreditUsed}i<.*?>\""
+            "Log-Format-apache": "%h \"%{apikeyName}i<.*?>\" %t \"%r\" %>s %b \"%{referer}<.*?>\" \"%{responseTime}<[0-9.]+>ms\" \"%{userAgent}<.*?>\" \"%{apikeyType}<.*?>\" \"%{ndIdRequested}<.*?>\" \"%{nbIdReturn}<.*?>\" \"%{nbIdRequestedToCache}<.*?>\" \"%{nbIdRequestedToOpenalex}<.*?>\" \"%{nbIdReturnFromCache}<.*?>\" \"%{nbIdReturnFromOpenalex}<.*?>\" \"%{nbCreditUsed}<.*?>\" \"%{globalCreditLimit}<.*?>\" \"%{clickandreadCreditLimit}<.*?>\" \"%{userCreditLimit}<.*?>\" \"%{remainingCredit}<.*?>\""
         }
     },
     "00-fr-inist-irevues-lodel-old": {
